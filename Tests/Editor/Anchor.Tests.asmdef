@@ -1,0 +1,1 @@
+{"name":"Anchor.Tests","references":["Anchor.Runtime","Anchor.Editor"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

@@ -1,0 +1,1 @@
+{"name":"Anchor.HostConsole.Disabled","includePlatforms":["Editor"],"defineConstraints":["ANCHOR_HOST_CONSOLE"],"autoReferenced":false,"references":["Anchor.Runtime","Anchor.Editor"]}
